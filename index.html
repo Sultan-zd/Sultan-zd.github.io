@@ -257,13 +257,13 @@ footer{position:relative;overflow:hidden;border-top:1px solid var(--border);padd
 .fc a:hover{color:var(--acc-s)}
 .fb{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px 0;border-top:1px solid var(--border);font-size:.84rem;color:var(--muted)}
 .fb a:hover{color:var(--acc-s)}
-.big{font-size:clamp(4.4rem,16vw,15rem);font-weight:700;letter-spacing:-.07em;line-height:.8;text-align:center;white-space:nowrap;padding:30px 0 0;margin-bottom:-.12em;background:linear-gradient(180deg,rgba(142,197,255,.55),rgba(111,182,255,.08) 85%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none}
+.giantname{font-size:clamp(4.4rem,16vw,15rem);font-weight:700;letter-spacing:-.07em;line-height:.8;text-align:center;white-space:nowrap;padding:30px 0 0;margin-bottom:-.12em;background:linear-gradient(180deg,rgba(142,197,255,.55),rgba(111,182,255,.08) 85%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none}
 
 @media(max-width:1020px){
   .links{display:none}.nav{justify-content:space-between}
   .svc{grid-template-columns:1fr 1fr}
   .stats{grid-template-columns:1fr 1fr}
-  .ab{grid-template-columns:1fr;gap:50px}.pcard{max-width:440px}
+  .ab{grid-template-columns:1fr;gap:50px}.ab>div:first-child{max-width:440px;width:100%}
   .hfb{opacity:.35}
   .veil{background:linear-gradient(180deg,transparent 0%,transparent 48%,rgba(5,7,10,.88) 62%,rgba(5,7,10,.95) 100%)}
   .vign{background:radial-gradient(ellipse at 50% 30%,transparent 60%,rgba(5,7,10,.7) 100%)}
@@ -489,7 +489,7 @@ footer{position:relative;overflow:hidden;border-top:1px solid var(--border);padd
     </div>
     <div class="fb"><span>© <span id="y"></span> Sultan Zeineddine</span><a href="#top" data-i="ft.top">Back to top ↑</a></div>
   </div>
-  <div class="big">Zeineddine</div>
+  <div class="giantname">Zeineddine</div>
 </footer>
 
 <script>
