@@ -9,7 +9,7 @@
 <meta property="og:description" content="I detect. I defend. I build.">
 <meta property="og:image" content="photo-square.jpg">
 <meta name="theme-color" content="#05070a">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop stop-color='%23a6e94a'/><stop offset='1' stop-color='%232dd4bf'/></linearGradient></defs><rect width='64' height='64' rx='14' fill='%2305070a'/><text x='9' y='44' font-family='Arial' font-weight='700' font-size='30' fill='url(%23g)'>SZ</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop stop-color='%238ec5ff'/><stop offset='1' stop-color='%234f8cff'/></linearGradient></defs><rect width='64' height='64' rx='14' fill='%2305070a'/><text x='9' y='44' font-family='Arial' font-weight='700' font-size='30' fill='url(%23g)'>SZ</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -18,9 +18,9 @@
 <style>
 :root{
   --bg:#05070a;--panel:#0a0d10;--panel2:#0f1417;--fg:#eef2f0;--muted:#8b9690;--soft:#c3ccc7;
-  --acc:#8bcf2a;--acc-s:#a6e94a;--acc-soft:#c9f57a;--acc2:#2dd4bf;--glow:rgba(139,207,42,.28);
+  --acc:#4f8cff;--acc-s:#8ec5ff;--acc-soft:#c4e1ff;--acc2:#6fb6ff;--glow:rgba(79,140,255,.28);
   --border:rgba(255,255,255,.075);--border2:rgba(255,255,255,.14);
-  --grad:linear-gradient(100deg,#a6e94a 0%,#8bcf2a 45%,#2dd4bf 100%);
+  --grad:linear-gradient(100deg,#c4e1ff 0%,#8ec5ff 40%,#4f8cff 100%);
   --ease:cubic-bezier(.22,1,.36,1);--r:22px;--gut:clamp(20px,5vw,72px);
   --ff:Geist,system-ui,-apple-system,"Segoe UI",sans-serif;--fm:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --card-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 30px 80px -40px rgba(0,0,0,.9);
@@ -30,7 +30,7 @@ html{scroll-behavior:smooth}
 body{font-family:var(--ff);background:var(--bg);color:var(--fg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 button{font-family:inherit}
-::selection{background:var(--acc);color:#05070a}
+::selection{background:var(--acc);color:#fff}
 .shell{max-width:1240px;margin:0 auto;padding:0 var(--gut)}
 .gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--fm);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--acc-s);margin-bottom:22px}
@@ -39,8 +39,8 @@ button{font-family:inherit}
 .lead{color:var(--muted);font-size:1.06rem;max-width:560px;margin-top:18px}
 .arr{width:14px;height:14px;flex:none}
 .btn{display:inline-flex;align-items:center;gap:10px;font-weight:500;font-size:.95rem;padding:14px 22px;border-radius:999px;transition:transform .4s var(--ease),box-shadow .4s,background .3s,border-color .3s;white-space:nowrap}
-.btn.pri{background:var(--grad);color:#05070a;box-shadow:0 10px 30px -10px rgba(139,207,42,.6)}
-.btn.pri:hover{transform:translateY(-2px);box-shadow:0 16px 40px -10px rgba(139,207,42,.75)}
+.btn.pri{background:var(--grad);color:#05070a;box-shadow:0 10px 30px -10px rgba(79,140,255,.6)}
+.btn.pri:hover{transform:translateY(-2px);box-shadow:0 16px 40px -10px rgba(79,140,255,.75)}
 .btn.sec{background:rgba(255,255,255,.04);border:1px solid var(--border2);backdrop-filter:blur(10px)}
 .btn.sec:hover{background:rgba(255,255,255,.08);transform:translateY(-2px)}
 .glass{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));border:1px solid var(--border);border-radius:var(--r);box-shadow:var(--card-shadow);backdrop-filter:blur(14px)}
@@ -65,18 +65,20 @@ header.sc .nav{background:rgba(8,11,14,.82)}
 #gl{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1.6s var(--ease)}
 #gl.on{opacity:1}
 .veil{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(5,7,10,.75) 0%,rgba(5,7,10,.25) 42%,transparent 62%)}
-.vign{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 40%,transparent 55%,rgba(5,7,10,.85) 100%)}
+.vign{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 40%,transparent 62%,rgba(5,7,10,.75) 100%)}
 .hcontent{position:absolute;inset:0;display:flex;align-items:center;pointer-events:none}
 .hcontent .shell{width:100%}
 .hbox{max-width:600px;pointer-events:auto}
 .chip{display:inline-flex;align-items:center;gap:10px;font-size:.82rem;color:var(--soft);padding:7px 14px 7px 8px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid var(--border2);backdrop-filter:blur(8px)}
-.chip i{width:18px;height:18px;border-radius:50%;background:radial-gradient(circle,var(--acc-s) 0 30%,rgba(139,207,42,.25) 32% 100%)}
-.hero h1{font-size:clamp(3.2rem,6.4vw,5.6rem);font-weight:500;letter-spacing:-.05em;line-height:1.02;margin:26px 0 24px}
+.chip i{width:18px;height:18px;border-radius:50%;background:radial-gradient(circle,var(--acc-s) 0 30%,rgba(79,140,255,.25) 32% 100%)}
+.hero h1{font-size:clamp(3.4rem,6.8vw,6rem);font-weight:600;letter-spacing:-.055em;line-height:.98;margin:26px 0 22px}
 .hero h1 .ln{display:block}
 .hero h1 .c{display:inline-block;opacity:0;transform:translateY(40px) rotateX(-60deg);filter:blur(6px);transition:opacity .9s var(--ease),transform 1s var(--ease),filter .9s var(--ease)}
 .hero h1.go .c{opacity:1;transform:none;filter:none}
-.hero h1 .ln.g .c{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:var(--bw) 100%;background-position:var(--bx) 0}
-.hsub{color:var(--muted);font-size:1.05rem;max-width:470px}
+.hsub{color:var(--muted);font-size:1.05rem;max-width:470px;margin-top:14px}
+.hrole{font-size:clamp(1.15rem,1.8vw,1.45rem);font-weight:500;letter-spacing:-.02em;color:var(--soft)}
+.hrole .sep{color:var(--muted);margin:0 4px}
+.dotc{color:var(--acc);font-weight:inherit}
 .hbtns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .proof{display:flex;flex-wrap:wrap;align-items:center;gap:26px;margin-top:38px}
 .who{display:flex;align-items:center;gap:12px}
@@ -87,18 +89,13 @@ header.sc .nav{background:rgba(8,11,14,.82)}
 .pr svg{width:22px;height:22px;color:var(--acc-s)}
 .fade-in{opacity:0;transform:translateY(16px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
 .ready .fade-in{opacity:1;transform:none}
-.scard{position:absolute;right:var(--gut);bottom:34px;width:230px;padding:18px 18px 16px;pointer-events:auto}
-.scard b{display:block;font-size:1.2rem;font-weight:500;letter-spacing:-.02em;line-height:1.2}
-.scard div{display:flex;justify-content:space-between;align-items:center;margin-top:18px;font-size:.78rem;color:var(--muted)}
-.scard i{width:30px;height:30px;border-radius:50%;background:var(--fg);color:#05070a;display:grid;place-items:center;animation:bob 2s ease-in-out infinite}
-.scard i svg{width:14px;height:14px}
 @keyframes bob{50%{transform:translateY(4px)}}
 .statement{position:absolute;inset:0;display:flex;align-items:flex-end;padding-bottom:12vh!important;justify-content:center;text-align:center;pointer-events:none;padding:0 var(--gut)}
 .statement p{font-size:clamp(2rem,4.6vw,3.8rem);font-weight:500;letter-spacing:-.04em;line-height:1.12;max-width:1000px}
 .statement .w{display:inline-block;opacity:0;filter:blur(14px);transform:translateY(14px);transition:opacity .5s,filter .6s,transform .6s}
 .statement .w.on{opacity:1;filter:none;transform:none}
 .statement .w.g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hfb{position:absolute;right:calc(var(--gut) + 40px);top:50%;transform:translateY(-50%);width:min(34vw,420px);aspect-ratio:4/5;border-radius:24px;overflow:hidden;border:1px solid var(--border2);box-shadow:0 40px 120px -30px rgba(139,207,42,.35)}
+.hfb{position:absolute;right:calc(var(--gut) + 40px);top:50%;transform:translateY(-50%);width:min(34vw,420px);aspect-ratio:4/5;border-radius:24px;overflow:hidden;border:1px solid var(--border2);box-shadow:0 40px 120px -30px rgba(79,140,255,.35)}
 .hfb img{width:100%;height:100%;object-fit:cover}
 .gl-ok .hfb{display:none}
 
@@ -127,12 +124,12 @@ section.s{padding:130px 0;position:relative}
 /* services cards */
 .svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .sv{position:relative;overflow:hidden;padding:0 0 30px;transition:border-color .4s,transform .6s var(--ease)}
-.sv:hover{border-color:rgba(166,233,74,.28)}
+.sv:hover{border-color:rgba(142,197,255,.28)}
 .sv .art{height:210px;position:relative;display:grid;place-items:center;perspective:700px;overflow:hidden;border-bottom:1px solid var(--border)}
-.sv .art::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(139,207,42,.22),transparent 65%);filter:blur(8px)}
+.sv .art::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(79,140,255,.22),transparent 65%);filter:blur(8px)}
 .sv .tx{padding:26px 28px 0}
 .sv .ic{display:inline-flex;align-items:center;gap:10px;font-size:.8rem;color:var(--muted)}
-.sv .ic span{width:32px;height:32px;border-radius:10px;border:1px solid var(--border2);display:grid;place-items:center;color:var(--acc-s);background:rgba(139,207,42,.06)}
+.sv .ic span{width:32px;height:32px;border-radius:10px;border:1px solid var(--border2);display:grid;place-items:center;color:var(--acc-s);background:rgba(79,140,255,.06)}
 .sv .ic svg{width:16px;height:16px}
 .sv h3{font-size:1.45rem;font-weight:600;letter-spacing:-.03em;margin:16px 0 10px}
 .sv p{color:var(--muted);font-size:.95rem}
@@ -140,7 +137,7 @@ section.s{padding:130px 0;position:relative}
 .sv li{display:flex;gap:10px;font-size:.88rem;color:var(--soft)}
 .sv li svg{width:16px;height:16px;flex:none;color:var(--acc-s);margin-top:3px}
 /* css 3d art */
-.term3d{width:220px;height:140px;border-radius:12px;background:#0b1013;border:1px solid var(--border2);transform:rotateX(18deg) rotateY(-22deg) rotateZ(4deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.9),0 0 0 1px rgba(139,207,42,.12);padding:12px;font:500 .62rem var(--fm);color:#6f7b74;transition:transform .8s var(--ease);position:relative}
+.term3d{width:220px;height:140px;border-radius:12px;background:#0b1013;border:1px solid var(--border2);transform:rotateX(18deg) rotateY(-22deg) rotateZ(4deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.9),0 0 0 1px rgba(79,140,255,.12);padding:12px;font:500 .62rem var(--fm);color:#6f7b74;transition:transform .8s var(--ease);position:relative}
 .sv:hover .term3d{transform:rotateX(8deg) rotateY(-10deg) rotateZ(2deg)}
 .term3d .dots{display:flex;gap:4px;margin-bottom:10px}.term3d .dots i{width:6px;height:6px;border-radius:50%;background:#2a3330}
 .term3d .l{white-space:nowrap;overflow:hidden;line-height:1.75}
@@ -151,14 +148,14 @@ section.s{padding:130px 0;position:relative}
 .sv:hover .env3d{transform:rotateX(6deg) rotateY(8deg)}
 .env3d .bk{position:absolute;inset:0;border-radius:12px;background:linear-gradient(160deg,#1a2420,#0c1110);border:1px solid var(--border2);box-shadow:0 30px 60px -20px rgba(0,0,0,.9)}
 .env3d .fl{position:absolute;left:0;right:0;top:0;height:70px;clip-path:polygon(0 0,100% 0,50% 100%);background:linear-gradient(180deg,#22302a,#121a17);border-radius:12px 12px 0 0}
-.env3d .sh3{position:absolute;right:-26px;bottom:-26px;width:74px;height:86px;filter:drop-shadow(0 0 18px rgba(139,207,42,.55));animation:fl 4s ease-in-out infinite}
+.env3d .sh3{position:absolute;right:-26px;bottom:-26px;width:74px;height:86px;filter:drop-shadow(0 0 18px rgba(79,140,255,.55));animation:fl 4s ease-in-out infinite}
 @keyframes fl{50%{transform:translateY(-8px)}}
 .stack3d{position:relative;width:170px;height:170px;transform:rotateX(58deg) rotateZ(-42deg);transform-style:preserve-3d;transition:transform .8s var(--ease)}
 .sv:hover .stack3d{transform:rotateX(52deg) rotateZ(-30deg)}
-.stack3d i{position:absolute;inset:0;border-radius:18px;border:1px solid rgba(166,233,74,.35);background:rgba(139,207,42,.06);box-shadow:0 0 30px -6px rgba(139,207,42,.3) inset;animation:lift 4s var(--ease) infinite}
+.stack3d i{position:absolute;inset:0;border-radius:18px;border:1px solid rgba(142,197,255,.35);background:rgba(79,140,255,.06);box-shadow:0 0 30px -6px rgba(79,140,255,.3) inset;animation:lift 4s var(--ease) infinite}
 .stack3d i:nth-child(1){transform:translateZ(0)}
-.stack3d i:nth-child(2){transform:translateZ(26px);animation-delay:.2s;border-color:rgba(45,212,191,.4)}
-.stack3d i:nth-child(3){transform:translateZ(52px);animation-delay:.4s;background:linear-gradient(135deg,rgba(166,233,74,.5),rgba(45,212,191,.4));border-color:transparent}
+.stack3d i:nth-child(2){transform:translateZ(26px);animation-delay:.2s;border-color:rgba(111,182,255,.4)}
+.stack3d i:nth-child(3){transform:translateZ(52px);animation-delay:.4s;background:linear-gradient(135deg,rgba(142,197,255,.5),rgba(111,182,255,.4));border-color:transparent}
 @keyframes lift{50%{translate:0 0 0}}
 
 /* ---------- WORK ---------- */
@@ -170,12 +167,12 @@ section.s{padding:130px 0;position:relative}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 .pc{position:relative;overflow:hidden;padding:32px 32px 28px;display:flex;flex-direction:column;min-height:330px;transform-style:preserve-3d;transition:border-color .4s,transform .5s var(--ease),opacity .8s var(--ease);opacity:0}
 .pc.show{opacity:1}
-.pc::before{content:"";position:absolute;inset:0;background:radial-gradient(500px circle at var(--x,50%) var(--y,0%),rgba(139,207,42,.12),transparent 45%);opacity:0;transition:opacity .4s;pointer-events:none}
-.pc:hover{border-color:rgba(166,233,74,.3)}.pc:hover::before{opacity:1}
+.pc::before{content:"";position:absolute;inset:0;background:radial-gradient(500px circle at var(--x,50%) var(--y,0%),rgba(79,140,255,.12),transparent 45%);opacity:0;transition:opacity .4s;pointer-events:none}
+.pc:hover{border-color:rgba(142,197,255,.3)}.pc:hover::before{opacity:1}
 .pc.big{grid-column:span 2;min-height:300px}
 .pc .t{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .pc .cat{font-family:var(--fm);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--acc-s)}
-.pc .live{font-size:.74rem;color:var(--acc-s);display:flex;align-items:center;gap:7px;padding:4px 10px;border-radius:999px;background:rgba(139,207,42,.1);border:1px solid rgba(139,207,42,.25)}
+.pc .live{font-size:.74rem;color:var(--acc-s);display:flex;align-items:center;gap:7px;padding:4px 10px;border-radius:999px;background:rgba(79,140,255,.1);border:1px solid rgba(79,140,255,.25)}
 .pc .live::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--acc-s);box-shadow:0 0 8px var(--acc)}
 .pc h3{font-size:2rem;font-weight:600;letter-spacing:-.04em;line-height:1.05;margin:26px 0 10px}
 .pc .one{font-size:1.02rem;color:var(--fg);margin-bottom:10px}
@@ -200,7 +197,7 @@ section.s{padding:130px 0;position:relative}
 
 /* ---------- ABOUT / TEAM ---------- */
 .ab{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
-.pcard{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--border2);aspect-ratio:4/5;box-shadow:0 50px 120px -40px rgba(139,207,42,.3);transform-style:preserve-3d;transition:transform .6s var(--ease)}
+.pcard{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--border2);aspect-ratio:4/5;box-shadow:0 50px 120px -40px rgba(79,140,255,.3);transform-style:preserve-3d;transition:transform .6s var(--ease)}
 .pcard img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transform:scale(1.06);transition:transform 1.6s var(--ease)}
 .pcard:hover img{transform:scale(1.02)}
 .pcard::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(5,7,10,.92) 100%)}
@@ -210,7 +207,7 @@ section.s{padding:130px 0;position:relative}
 .pcard .cap a{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.1);backdrop-filter:blur(8px);display:grid;place-items:center;transition:.3s}
 .pcard .cap a:hover{background:var(--acc);color:#05070a}
 .pcard .cap a svg{width:17px;height:17px}
-.ring3{position:absolute;inset:-14px;border-radius:34px;border:1px solid rgba(166,233,74,.18);pointer-events:none}
+.ring3{position:absolute;inset:-14px;border-radius:34px;border:1px solid rgba(142,197,255,.18);pointer-events:none}
 .ptxt p{color:var(--soft);font-size:1.06rem;margin-bottom:16px}
 .ptxt p strong{color:var(--fg);font-weight:500}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
@@ -223,7 +220,7 @@ section.s{padding:130px 0;position:relative}
 .steps::before{content:"";position:absolute;left:21px;top:10px;bottom:10px;width:2px;background:var(--border2);border-radius:2px}
 .steps .bar{position:absolute;left:21px;top:10px;width:2px;height:calc(100% - 20px);background:var(--grad);transform-origin:top;transform:scaleY(0);border-radius:2px}
 .step{position:relative;padding:28px 30px}
-.step::before{content:attr(data-n);position:absolute;left:-64px;top:26px;width:44px;height:44px;border-radius:50%;background:var(--bg);border:1px solid rgba(166,233,74,.45);display:grid;place-items:center;font:500 .78rem var(--fm);color:var(--acc-s);box-shadow:0 0 20px -4px rgba(139,207,42,.5)}
+.step::before{content:attr(data-n);position:absolute;left:-64px;top:26px;width:44px;height:44px;border-radius:50%;background:var(--bg);border:1px solid rgba(142,197,255,.45);display:grid;place-items:center;font:500 .78rem var(--fm);color:var(--acc-s);box-shadow:0 0 20px -4px rgba(79,140,255,.5)}
 .step .when{font-family:var(--fm);font-size:.76rem;color:var(--muted)}
 .step h3{font-size:1.5rem;font-weight:600;letter-spacing:-.03em;margin:6px 0 2px}
 .step .role{color:var(--acc-s);font-size:.92rem;font-weight:500;margin-bottom:12px}
@@ -235,20 +232,20 @@ section.s{padding:130px 0;position:relative}
 .sk{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 .skc{padding:28px}
 .skc h3{display:flex;align-items:center;gap:12px;font-size:1.15rem;font-weight:600;letter-spacing:-.02em;margin-bottom:18px}
-.skc h3 span{width:34px;height:34px;border-radius:10px;background:rgba(139,207,42,.08);border:1px solid rgba(139,207,42,.25);display:grid;place-items:center;color:var(--acc-s)}
+.skc h3 span{width:34px;height:34px;border-radius:10px;background:rgba(79,140,255,.08);border:1px solid rgba(79,140,255,.25);display:grid;place-items:center;color:var(--acc-s)}
 .skc h3 svg{width:16px;height:16px}
 .skc .tg{display:flex;flex-wrap:wrap;gap:8px}
 .skc .tg span{font-size:.84rem;color:var(--soft);padding:6px 12px;border-radius:999px;border:1px solid var(--border2);background:rgba(255,255,255,.02);transition:.3s}
-.skc .tg span:hover{border-color:rgba(166,233,74,.45);color:var(--fg)}
+.skc .tg span:hover{border-color:rgba(142,197,255,.45);color:var(--fg)}
 
 /* ---------- CONTACT ---------- */
-.ct{position:relative;overflow:hidden;padding:80px 60px;text-align:center;border-radius:32px;border:1px solid var(--border2);background:radial-gradient(ellipse at 50% 0%,rgba(139,207,42,.16),transparent 60%),radial-gradient(ellipse at 50% 120%,rgba(45,212,191,.14),transparent 60%),var(--panel)}
+.ct{position:relative;overflow:hidden;padding:80px 60px;text-align:center;border-radius:32px;border:1px solid var(--border2);background:radial-gradient(ellipse at 50% 0%,rgba(79,140,255,.16),transparent 60%),radial-gradient(ellipse at 50% 120%,rgba(111,182,255,.14),transparent 60%),var(--panel)}
 .ct .h2{font-size:clamp(2.4rem,5.4vw,4.4rem)}
 .ct .lead{margin:18px auto 0}
 .ct .btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:36px}
 .ct .mail{display:inline-block;margin-top:26px;font-family:var(--fm);font-size:.88rem;color:var(--muted)}
 .ct .mail:hover{color:var(--acc-s)}
-.orb{position:absolute;border-radius:50%;pointer-events:none;border:1px solid rgba(166,233,74,.25);background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.12),transparent 60%)}
+.orb{position:absolute;border-radius:50%;pointer-events:none;border:1px solid rgba(142,197,255,.25);background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.12),transparent 60%)}
 
 /* ---------- FOOTER ---------- */
 footer{position:relative;overflow:hidden;border-top:1px solid var(--border);padding-top:80px;margin-top:60px}
@@ -260,7 +257,7 @@ footer{position:relative;overflow:hidden;border-top:1px solid var(--border);padd
 .fc a:hover{color:var(--acc-s)}
 .fb{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px 0;border-top:1px solid var(--border);font-size:.84rem;color:var(--muted)}
 .fb a:hover{color:var(--acc-s)}
-.big{font-size:clamp(4.4rem,16vw,15rem);font-weight:700;letter-spacing:-.07em;line-height:.8;text-align:center;white-space:nowrap;padding:30px 0 0;margin-bottom:-.12em;background:linear-gradient(180deg,rgba(166,233,74,.55),rgba(45,212,191,.08) 85%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none}
+.big{font-size:clamp(4.4rem,16vw,15rem);font-weight:700;letter-spacing:-.07em;line-height:.8;text-align:center;white-space:nowrap;padding:30px 0 0;margin-bottom:-.12em;background:linear-gradient(180deg,rgba(142,197,255,.55),rgba(111,182,255,.08) 85%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none}
 
 @media(max-width:1020px){
   .links{display:none}.nav{justify-content:space-between}
@@ -268,10 +265,10 @@ footer{position:relative;overflow:hidden;border-top:1px solid var(--border);padd
   .stats{grid-template-columns:1fr 1fr}
   .ab{grid-template-columns:1fr;gap:50px}.pcard{max-width:440px}
   .hfb{opacity:.35}
-  .veil{background:linear-gradient(180deg,rgba(5,7,10,.1) 0%,rgba(5,7,10,.65) 55%,rgba(5,7,10,.92) 100%)}
+  .veil{background:linear-gradient(180deg,transparent 0%,transparent 48%,rgba(5,7,10,.88) 62%,rgba(5,7,10,.95) 100%)}
+  .vign{background:radial-gradient(ellipse at 50% 30%,transparent 60%,rgba(5,7,10,.7) 100%)}
   .hcontent{align-items:flex-end;padding-bottom:110px}
-  .scard{display:none}
-}
+  }
 @media(max-width:680px){
   .svc,.grid,.sk{grid-template-columns:1fr}.pc.big{grid-column:auto}
   .pc .kp{position:static;justify-content:flex-start;text-align:left;margin:4px 0 8px}
@@ -281,7 +278,8 @@ footer{position:relative;overflow:hidden;border-top:1px solid var(--border);padd
   .fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/-1}
   section.s{padding:96px 0}
   .proof,.hero .chip{display:none}
-  .hero h1{font-size:2.9rem;margin:0 0 16px}
+  .hero h1{font-size:3.1rem;margin:0 0 12px}
+  .hrole{font-size:1.05rem}
   .hsub{font-size:.96rem}
   .hbtns{margin-top:22px;gap:8px}.hbtns .btn{padding:12px 16px;font-size:.88rem}
   .hcontent{padding-bottom:36px}
@@ -312,8 +310,9 @@ footer{position:relative;overflow:hidden;border-top:1px solid var(--border);padd
     <div class="hfb"><img src="photo.jpg" alt="Sultan Zeineddine" fetchpriority="high"></div>
     <div class="veil"></div><div class="vign"></div>
     <div class="hcontent" id="hcontent"><div class="shell"><div class="hbox">
-      <span class="chip fade-in"><i></i><span data-i="h.chip">Cybersecurity engineer · SOC &amp; detection</span></span>
-      <h1 id="h1"><span class="ln" data-i="h.l1">I Detect.</span><span class="ln g" data-i="h.l2">I Defend.</span><span class="ln" data-i="h.l3">I Build.</span></h1>
+      <span class="chip fade-in"><i></i><span data-i="h.chip">Based in Marrakech, Morocco</span></span>
+      <h1 id="h1"><span class="ln">Sultan</span><span class="ln">Zeineddine<b class="dotc">.</b></span></h1>
+      <p class="hrole fade-in" style="transition-delay:.6s"><span class="gt" data-i="h.role">Cybersecurity Engineer</span> <span class="sep">·</span> <span data-i="h.role2">SOC &amp; Detection</span></p>
       <p class="hsub fade-in" style="transition-delay:.7s" data-i="h.sub">Final-year cybersecurity engineering student at ENSA Marrakech. I build detection pipelines, SOAR automation and the security tools analysts rely on.</p>
       <div class="hbtns fade-in" style="transition-delay:.8s">
         <a href="#work" class="btn pri"><span data-i="h.c1">See my work</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
@@ -321,12 +320,11 @@ footer{position:relative;overflow:hidden;border-top:1px solid var(--border);padd
         <a href="https://www.linkedin.com/in/sultan-zeineddine" target="_blank" rel="noopener" class="btn sec">LinkedIn</a>
       </div>
       <div class="proof fade-in" style="transition-delay:.9s">
-        <div class="who"><img src="photo-square.jpg" alt=""><div><b>Sultan Zeineddine</b><span>ENSA Marrakech</span></div></div>
-        <div class="pr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><div><b data-i="h.pr">1,236 automated tests</b><span data-i="h.prs">across my projects</span></div></div>
+        <div class="pr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b data-i="h.pr">DMARC platform in production</b><span data-i="h.prs">built during my SOC internship</span></div></div>
+        <div class="pr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><div><b data-i="h.pr2">ARGUS · 57 security tools</b><span data-i="h.prs2">for AI-assisted SecOps</span></div></div>
       </div>
     </div></div></div>
     <div class="statement" id="statement"><p id="stp" data-i="h.st">I build the defenses, then I try to break them.</p></div>
-    <div class="scard glass fade-in" style="transition-delay:1s"><b data-i="h.sc" data-html>Scroll down<br><span class="gt">&amp; dive in</span></b><div><span data-i="h.ex">Explore</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14m0 0-6-6m6 6 6-6"/></svg></i></div></div>
   </div>
 </section>
 
@@ -360,7 +358,7 @@ footer{position:relative;overflow:hidden;border-top:1px solid var(--border);padd
       </article>
       <article class="sv glass rv d1">
         <div class="art"><div class="env3d"><div class="bk"></div><div class="fl"></div>
-          <svg class="sh3" viewBox="0 0 24 28"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c9f57a"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient></defs><path d="M12 1 2 5v8c0 6.4 4.3 11.9 10 13.6 5.7-1.7 10-7.2 10-13.6V5L12 1Z" fill="url(#sg)"/><path d="m7.5 13.5 3 3 6-6.5" fill="none" stroke="#05070a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+          <svg class="sh3" viewBox="0 0 24 28"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c4e1ff"/><stop offset="1" stop-color="#4f8cff"/></linearGradient></defs><path d="M12 1 2 5v8c0 6.4 4.3 11.9 10 13.6 5.7-1.7 10-7.2 10-13.6V5L12 1Z" fill="url(#sg)"/><path d="m7.5 13.5 3 3 6-6.5" fill="none" stroke="#05070a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
         <div class="tx">
           <div class="ic"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span style="width:auto;height:auto;border:0;background:none;color:var(--muted)">DMARC · SPF · DKIM</span></div>
           <h3 data-i="e2.h">Email &amp; Domain Security</h3>
@@ -447,8 +445,8 @@ footer{position:relative;overflow:hidden;border-top:1px solid var(--border);padd
 <section class="s" id="experience">
   <div class="shell">
     <div class="sh">
-      <div class="eyebrow rv" data-i="x.eb">Experience</div>
-      <h2 class="h2 blurin" data-i="x.h" data-html>Where I've worked<br><span class="gt">and what I shipped.</span></h2>
+      <div class="eyebrow rv" data-i="x.eb">Experience &amp; education</div>
+      <h2 class="h2 blurin" data-i="x.h" data-html>My path,<br><span class="gt">from school to production.</span></h2>
     </div>
     <div class="steps" id="steps"><div class="bar" id="sbar"></div></div>
   </div>
@@ -469,7 +467,6 @@ footer{position:relative;overflow:hidden;border-top:1px solid var(--border);padd
 <section class="s" id="contact" style="padding-bottom:60px">
   <div class="shell">
     <div class="ct rv">
-      <span class="orb" style="width:120px;height:120px;left:6%;top:14%"></span><span class="orb" style="width:70px;height:70px;right:9%;bottom:16%"></span>
       <div class="eyebrow" data-i="c.eb">Contact</div>
       <h2 class="h2" data-i="c.h" data-html>Ready to work<br><span class="gt">together?</span></h2>
       <p class="lead" data-i="c.p">Open to SOC, detection engineering and security tooling opportunities. Email is the fastest way to reach me.</p>
@@ -488,7 +485,7 @@ footer{position:relative;overflow:hidden;border-top:1px solid var(--border);padd
     <div class="fg">
       <div><a href="#top" class="brand"><span class="mark">SZ</span><span>Sultan Zeineddine</span></a><p data-i="ft.p">Cybersecurity engineer focused on SOC operations, detection engineering and email security.</p></div>
       <div class="fc"><b data-i="ft.k1">Navigate</b><a href="#expertise" data-i="n.exp">Expertise</a><a href="#work" data-i="n.work">Work</a><a href="#about" data-i="n.about">About</a><a href="#experience" data-i="n.xp">Experience</a></div>
-      <div class="fc"><b data-i="ft.k2">Elsewhere</b><a href="https://github.com/Sultan-zd" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/sultan-zeineddine" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://slsolutions.tech" target="_blank" rel="noopener">SLSolutions ↗</a><a href="mailto:sultan.zd2021@gmail.com">Email ↗</a></div>
+      <div class="fc"><b data-i="ft.k2">Elsewhere</b><a href="https://github.com/Sultan-zd" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/sultan-zeineddine" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://slsolutions.tech" target="_blank" rel="noopener">SLSolutions ↗</a><a href="mailto:sultan.zd2021@gmail.com" data-i="ft.mail">Email ↗</a></div>
     </div>
     <div class="fb"><span>© <span id="y"></span> Sultan Zeineddine</span><a href="#top" data-i="ft.top">Back to top ↑</a></div>
   </div>
@@ -511,7 +508,7 @@ const P=[
   one:{en:"Shows who is sending email in your domain's name.",fr:"Montre qui envoie des e-mails au nom de votre domaine."},
   d:{en:"Grades a domain's email posture from public DNS and collects DMARC reports from Gmail and Microsoft 365. Running in production at Teknologiia.",fr:"Note la posture e-mail d'un domaine depuis le DNS public et collecte les rapports DMARC de Gmail et Microsoft 365. En production chez Teknologiia."},
   s:["Java","Spring Boot","React","297 tests"],repo:"DMARC-Project",site:"https://dmarc.teknosoc.com"},
- {t:"Automated SOC",sel:1,c:"soc",cat:{en:"Detection & response",fr:"Détection & réponse"},
+ {t:"Automated SOC",tf:"SOC automatisé",sel:1,c:"soc",cat:{en:"Detection & response",fr:"Détection & réponse"},
   one:{en:"From alert to remediation, without manual steps.",fr:"De l'alerte à la remédiation, sans étape manuelle."},
   d:{en:"An Active Directory lab where Suricata and Wazuh feed Elastic SIEM, and Tines SOAR triggers Wazuh Active Response in real time.",fr:"Un lab Active Directory où Suricata et Wazuh alimentent Elastic SIEM, et où Tines SOAR déclenche Wazuh Active Response en temps réel."},
   s:["Elastic","Wazuh","Suricata","Tines","pfSense"]},
@@ -548,7 +545,7 @@ const X=[
  {w:{en:"Sep 2026 – Present",fr:"Sept. 2026 – Aujourd'hui"},o:"SLSolutions",r:{en:"Co-founder · Web Developer & Security",fr:"Co-fondateur · Développeur web & sécurité"},
   b:{en:["Design and build complete websites for clients, front-end and back-end.","Audit client applications with offensive methods and fix the vulnerabilities found."],fr:["Conception et développement de sites complets pour des clients, front-end et back-end.","Audit des applications clients avec des méthodes offensives et correction des vulnérabilités trouvées."]}},
  {w:{en:"Jul – Sep 2026 · Jounieh, Lebanon",fr:"Juil. – Sept. 2026 · Jounieh, Liban"},o:"Teknologiia",r:{en:"Cybersecurity Intern · SOC Team",fr:"Stagiaire cybersécurité · Équipe SOC"},
-  b:{en:["Designed and deployed a DMARC monitoring platform (SPF/DKIM), now in production.","Took part in daily Security Operations Center operations."],fr:["Conception et déploiement d'une plateforme de supervision DMARC (SPF/DKIM), aujourd'hui en production.","Participation aux opérations quotidiennes du SOC."]}},
+  b:{en:["Designed and deployed a DMARC monitoring platform (SPF/DKIM), now in production.","Took part in the SOC team's daily work."],fr:["Conception et déploiement d'une plateforme de supervision DMARC (SPF/DKIM), aujourd'hui en production.","Participation au travail quotidien de l'équipe SOC."]}},
  {w:{en:"Jul – Aug 2025 · Beirut, Lebanon",fr:"Juil. – Août 2025 · Beyrouth, Liban"},o:"Touch Lebanon",r:{en:"Cybersecurity Intern · IT Department",fr:"Stagiaire cybersécurité · Département IT"},
   b:{en:["Deployed a 3-node ELK Stack cluster on my own to centralize and analyze logs.","Designed a simulated phishing campaign and an employee awareness program."],fr:["Déploiement en autonomie d'un cluster ELK Stack à 3 nœuds pour centraliser et analyser les logs.","Conception d'une campagne de phishing simulée et d'un programme de sensibilisation."]}},
  {w:{en:"Sep 2022 – Present · Marrakech",fr:"Sept. 2022 – Aujourd'hui · Marrakech"},o:"ENSA Marrakech",r:{en:"State Engineering Degree · Cyber Defense & Embedded Telecom Systems",fr:"Diplôme d'Ingénieur d'État · Cyberdéfense & Télécoms Embarqués"},
@@ -565,10 +562,10 @@ const K=[
 const MQ=[["eye",{en:"SOC operations",fr:"Opérations SOC"}],["bolt",{en:"SIEM / SOAR",fr:"SIEM / SOAR"}],["mail",{en:"Email security",fr:"Sécurité e-mail"}],["search",{en:"Threat intelligence",fr:"Threat intelligence"}],["shield",{en:"Incident response",fr:"Réponse aux incidents"}],["bug",{en:"Web pentesting",fr:"Pentest web"}],["code",{en:"Security tooling",fr:"Outillage sécurité"}],["lock",{en:"Zero Trust",fr:"Zero Trust"}]];
 const FR={
  "n.exp":"Expertise","n.work":"Projets","n.about":"À propos","n.xp":"Expérience","n.ct":"Contact","n.cta":"Me contacter",
- "h.chip":"Ingénieur cybersécurité · SOC & détection","h.l1":"Je détecte.","h.l2":"Je défends.","h.l3":"Je construis.",
+ "h.chip":"Basé à Marrakech, Maroc","h.role":"Ingénieur cybersécurité","h.role2":"SOC & Détection",
  "h.sub":"Élève ingénieur en dernière année de cybersécurité à l'ENSA Marrakech. Je construis des chaînes de détection, de l'automatisation SOAR et les outils de sécurité sur lesquels s'appuient les analystes.",
- "h.c1":"Voir mes projets","h.pr":"1 236 tests automatisés","h.prs":"dans mes projets","h.st":"Je construis les défenses, puis j'essaie de les casser.",
- "h.sc":"Défilez<br><span class=\"gt\">& plongez</span>","h.ex":"Explorer","d.t":"Mes domaines",
+ "h.c1":"Voir mes projets","h.pr":"Plateforme DMARC en production","h.prs":"conçue pendant mon stage SOC","h.pr2":"ARGUS · 57 outils de sécurité","h.prs2":"pour la SecOps assistée par l'IA","h.st":"Je construis les défenses, puis j'essaie de les casser.",
+ "d.t":"Mes domaines",
  "e.eb":"Expertise","e.h":"Construit comme un ingénieur.<br><span class=\"gt\">Testé comme un attaquant.</span>","e.p":"Trois domaines sur lesquels je travaille chaque jour, de la première ligne de log à l'outil en production.",
  "e1.k":"SOC & SIEM/SOAR","e1.h":"Détection & réponse","e1.p":"Des chaînes SIEM et des playbooks SOAR qui transforment les logs réseau et endpoint en réponses automatisées et traçables.","e1.b1":"Elastic, Wazuh, Suricata, QRadar","e1.b2":"Règles Sigma associées à MITRE ATT&CK",
  "e2.h":"Sécurité e-mail & domaines","e2.p":"Je mesure et surveille l'authentification des e-mails, pour que personne ne puisse écrire au nom d'une organisation.","e2.b1":"Score de posture depuis le DNS public","e2.b2":"Rapports DMARC de Gmail & Microsoft 365",
@@ -579,9 +576,9 @@ const FR={
  "a.p1":"Je suis <strong>élève ingénieur en cinquième année de Cyberdéfense et Systèmes de Télécommunications Embarqués</strong> à l'ENSA Marrakech, avec une expérience concrète en opérations SOC, détection des menaces et sécurité des applications web.",
  "a.p2":"J'ai co-fondé <strong>SLSolutions</strong>, où nous développons des applications web et les auditons avec des méthodes offensives. La plateforme DMARC conçue pendant mon stage SOC est aujourd'hui en production.",
  "fk1":"Basé à","fv1":"Marrakech, Maroc","fk2":"École","fk3":"Langues","fv3":"Arabe · Français · Anglais","fk4":"Mode de travail","fv4":"À distance ou sur site",
- "x.eb":"Expérience","x.h":"Où j'ai travaillé<br><span class=\"gt\">et ce que j'ai livré.</span>","k.eb":"Outils","k.h":"Les outils que j'utilise.",
+ "x.eb":"Expérience & formation","x.h":"Mon parcours,<br><span class=\"gt\">de l'école à la production.</span>","k.eb":"Outils","k.h":"Les outils que j'utilise.",
  "c.eb":"Contact","c.h":"Prêt à travailler<br><span class=\"gt\">ensemble ?</span>","c.p":"Ouvert aux opportunités en SOC, ingénierie de détection et outillage sécurité. L'e-mail est le moyen le plus rapide de me joindre.","c.b1":"Envoyer un e-mail",
- "ft.p":"Ingénieur cybersécurité spécialisé en opérations SOC, ingénierie de détection et sécurité des e-mails.","ft.k1":"Navigation","ft.k2":"Ailleurs","ft.top":"Haut de page ↑"
+ "ft.p":"Ingénieur cybersécurité spécialisé en opérations SOC, ingénierie de détection et sécurité des e-mails.","ft.k1":"Navigation","ft.k2":"Ailleurs","ft.top":"Haut de page ↑","ft.mail":"E-mail ↗"
 };
 const EN={};document.querySelectorAll('[data-i]').forEach(e=>{if(!(e.dataset.i in EN))EN[e.dataset.i]=e.hasAttribute('data-html')?e.innerHTML:e.textContent});
 let L='en',F='sel';
@@ -590,8 +587,7 @@ function words(el){const tmp=document.createElement('div');tmp.innerHTML=el.inne
   const walk=(n,wrapCls)=>{n.childNodes.forEach(c=>{if(c.nodeType===3){c.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;out+=/^\s+$/.test(t)?' ':`<span class="w${wrapCls?' '+wrapCls:''}">${t.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</span>`})}
     else if(c.nodeName==='BR')out+='<br>';else if(c.classList&&c.classList.contains('gt'))walk(c,'gt');else walk(c,wrapCls)})};
   walk(tmp,'');el.innerHTML=out;el.querySelectorAll('.w').forEach((w,i)=>w.style.transitionDelay=(i*.05)+'s');}
-function chars(){const h=$('h1');h.querySelectorAll('.ln').forEach((ln,li)=>{const t=ln.textContent;ln.innerHTML='';[...t].forEach((ch,ci)=>{const s=document.createElement('span');s.className='c';s.textContent=ch===' '?' ':ch;s.style.transitionDelay=(.15+li*.16+ci*.03)+'s';ln.appendChild(s)});
-  if(ln.classList.contains('g')){const cs=[...ln.querySelectorAll('.c')];let x=0;const tw=ln.getBoundingClientRect().width||1;cs.forEach(c=>{c.style.setProperty('--bw',tw+'px');c.style.setProperty('--bx',-x+'px');x+=c.getBoundingClientRect().width})}})}
+function chars(){const h=$('h1');if(h.dataset.done)return;h.dataset.done=1;h.querySelectorAll('.ln').forEach((ln,li)=>{const nodes=[...ln.childNodes];ln.innerHTML='';let ci=0;nodes.forEach(n=>{const mk=()=>{const s=document.createElement('span');s.className='c';s.style.transitionDelay=(.15+li*.16+ci++*.035)+'s';ln.appendChild(s);return s};if(n.nodeType===3){[...n.textContent].forEach(ch=>{mk().textContent=ch})}else{mk().appendChild(n)}})})}
 function stWords(){const p=$('stp');const ws=p.textContent.trim().split(/\s+/);p.innerHTML=ws.map((w,i)=>`<span class="w${i>=ws.length-3?' g':''}">${w}</span>`).join(' ')}
 
 function cards(){
@@ -599,7 +595,7 @@ function cards(){
   $('grid').innerHTML=list.map(p=>`<article class="pc glass${p.big&&F==='sel'?' big':''}">
     <div class="t"><span class="cat">${p.cat[L]}</span>${p.live?`<span class="live">${L==='fr'?'En production':'In production'}</span>`:''}</div>
     ${p.kp&&F==='sel'?`<div class="kp">${p.kp.map(k=>`<div><b class="gt">${k[0]}</b><span>${k[1][L]}</span></div>`).join('')}</div>`:''}
-    <h3>${p.t}</h3><p class="one">${p.one[L]}</p><p class="d">${p.d[L]}</p>
+    <h3>${L==='fr'&&p.tf?p.tf:p.t}</h3><p class="one">${p.one[L]}</p><p class="d">${p.d[L]}</p>
     <div class="bt">${p.s.map(x=>`<span>${x}</span>`).join('')}</div>
     <div class="lk">${p.site?`<a href="${p.site}" target="_blank" rel="noopener">${L==='fr'?'Site en ligne':'Live site'}${ARR}</a>`:''}${p.repo?`<a href="${GH+p.repo}" target="_blank" rel="noopener">GitHub${ARR}</a>`:`<em>${p.priv?(L==='fr'?'Dépôt privé':'Private repository'):(L==='fr'?'Projet de lab':'Lab project')}</em>`}</div>
   </article>`).join('');
@@ -616,7 +612,7 @@ function setL(l){L=l;document.documentElement.lang=l;const D=l==='fr'?FR:EN;
   document.querySelectorAll('[data-i]').forEach(e=>{const v=D[e.dataset.i]??EN[e.dataset.i];if(v==null)return;e.hasAttribute('data-html')?e.innerHTML=v:e.textContent=v;
     if(e.classList.contains('blurin'))words(e)});
   chars();if(document.body.classList.contains('ready'))$('h1').classList.add('go');
-  stWords();render();
+  stWords();render();if(typeof fmtNums==='function')fmtNums();
   document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
   try{localStorage.setItem('lang',l)}catch(e){}}
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setL(b.dataset.l));
@@ -629,8 +625,9 @@ function tilt(el,m){if(RM||!matchMedia('(hover:hover)').matches)return;
 /* reveal */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
   e.target.querySelectorAll&&e.target.querySelectorAll('[data-c]').forEach(countUp);io.unobserve(e.target)}),{threshold:.15});
-function countUp(el){if(el._c)return;el._c=1;const n=+el.dataset.c,loc=L==='fr'?'fr-FR':'en-US';if(RM)return;let s=null;
-  const f=t=>{s??=t;const k=Math.min((t-s)/1700,1);el.textContent=Math.round(n*(1-Math.pow(1-k,4))).toLocaleString(loc);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+function fmtNums(){document.querySelectorAll('[data-c]').forEach(el=>{if(el._c&&!el._run)el.textContent=(+el.dataset.c).toLocaleString(L==='fr'?'fr-FR':'en-US')})}
+function countUp(el){if(el._c)return;el._c=1;el._run=1;const n=+el.dataset.c;if(RM){el._run=0;fmtNums();return}let s=null;
+  const f=t=>{s??=t;const k=Math.min((t-s)/1700,1);el.textContent=Math.round(n*(1-Math.pow(1-k,4))).toLocaleString(L==='fr'?'fr-FR':'en-US');if(k<1)requestAnimationFrame(f);else el._run=0};requestAnimationFrame(f)}
 
 /* scroll */
 window.HERO={p:0};
@@ -638,7 +635,6 @@ function onScroll(){
   $('hdr').classList.toggle('sc',scrollY>40);
   const hero=document.querySelector('.hero');const max=hero.offsetHeight-innerHeight;const p=Math.min(1,Math.max(0,scrollY/max));window.HERO.p=p;
   const hc=$('hcontent');const fo=Math.min(1,Math.max(0,(p-.08)/.2));hc.style.opacity=1-fo;hc.style.transform=`translateY(${-fo*60}px)`;hc.style.pointerEvents=fo>.5?'none':'';
-  document.querySelector('.scard').style.opacity=1-fo;
   const ws=$('stp').querySelectorAll('.w');const sp=Math.min(1,Math.max(0,(p-.3)/.42));const n=Math.round(sp*ws.length);
   ws.forEach((w,i)=>w.classList.toggle('on',i<n));$('statement').style.opacity=p>.9?Math.max(0,1-(p-.9)*10):1;
   const st=$('steps');if(st){const r=st.getBoundingClientRect();const k=Math.min(1,Math.max(0,(innerHeight*.7-r.top)/r.height));const b=$('sbar');if(b)b.style.transform=`scaleY(${k})`}
@@ -666,16 +662,16 @@ renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));
 renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.outputColorSpace=THREE.SRGBColorSpace;
 const scene=new THREE.Scene();scene.fog=new THREE.FogExp2(0x05070a,.045);
 const cam=new THREE.PerspectiveCamera(40,1,.1,200);cam.position.set(0,0.4,11);
-const LIME=new THREE.Color(0xa6e94a),TEAL=new THREE.Color(0x2dd4bf);
+const LIME=new THREE.Color(0x8ec5ff),TEAL=new THREE.Color(0x4f8cff);
 scene.add(new THREE.AmbientLight(0xffffff,.35));
-const pl1=new THREE.PointLight(0xa6e94a,40,30);pl1.position.set(4,3,5);scene.add(pl1);
-const pl2=new THREE.PointLight(0x2dd4bf,30,30);pl2.position.set(-5,-2,4);scene.add(pl2);
+const pl1=new THREE.PointLight(0x8ec5ff,40,30);pl1.position.set(4,3,5);scene.add(pl1);
+const pl2=new THREE.PointLight(0x4f8cff,30,30);pl2.position.set(-5,-2,4);scene.add(pl2);
 const dl=new THREE.DirectionalLight(0xffffff,1.1);dl.position.set(2,4,6);scene.add(dl);
 
 const root=new THREE.Group();scene.add(root);
 
 /* grid floor */
-const gridMat=new THREE.LineBasicMaterial({color:0x8bcf2a,transparent:true,opacity:.16});
+const gridMat=new THREE.LineBasicMaterial({color:0x4f8cff,transparent:true,opacity:.16});
 const gg=new THREE.BufferGeometry();const gp=[];const S=40,N=40;
 for(let i=-N;i<=N;i++){gp.push(i,0,-S, i,0,S);gp.push(-S,0,i, S,0,i)}
 gg.setAttribute('position',new THREE.Float32BufferAttribute(gp,3));
@@ -688,10 +684,10 @@ function roundedTex(img){
   const ir=img.naturalWidth/img.naturalHeight,tr=w/h;let sw,sh,sx,sy;if(ir>tr){sh=img.naturalHeight;sw=sh*tr;sx=(img.naturalWidth-sw)/2;sy=0}else{sw=img.naturalWidth;sh=sw/tr;sx=0;sy=0}
   x.drawImage(img,sx,sy,sw,sh,0,0,w,h);
   const g=x.createLinearGradient(0,h*.55,0,h);g.addColorStop(0,'rgba(5,7,10,0)');g.addColorStop(1,'rgba(5,7,10,.55)');x.fillStyle=g;x.fillRect(0,0,w,h);x.restore();
-  x.lineWidth=6;const sg=x.createLinearGradient(0,0,w,h);sg.addColorStop(0,'rgba(201,245,122,.9)');sg.addColorStop(.5,'rgba(139,207,42,.25)');sg.addColorStop(1,'rgba(45,212,191,.85)');x.strokeStyle=sg;x.stroke();
+  x.lineWidth=6;const sg=x.createLinearGradient(0,0,w,h);sg.addColorStop(0,'rgba(196,225,255,.9)');sg.addColorStop(.5,'rgba(79,140,255,.25)');sg.addColorStop(1,'rgba(111,182,255,.85)');x.strokeStyle=sg;x.stroke();
   const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=renderer.capabilities.getMaxAnisotropy();return t}
 const card=new THREE.Group();root.add(card);
-const glowTex=(()=>{const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');const g=x.createRadialGradient(128,128,0,128,128,128);g.addColorStop(0,'rgba(166,233,74,.55)');g.addColorStop(.4,'rgba(139,207,42,.18)');g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,0,256,256);return new THREE.CanvasTexture(c)})();
+const glowTex=(()=>{const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');const g=x.createRadialGradient(128,128,0,128,128,128);g.addColorStop(0,'rgba(142,197,255,.55)');g.addColorStop(.4,'rgba(79,140,255,.18)');g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,0,256,256);return new THREE.CanvasTexture(c)})();
 const glow=new THREE.Sprite(new THREE.SpriteMaterial({map:glowTex,blending:THREE.AdditiveBlending,depthWrite:false,transparent:true}));glow.scale.set(9,9,1);glow.position.z=-1.2;card.add(glow);
 const photoMat=new THREE.MeshBasicMaterial({transparent:true,toneMapped:false});
 const photo=new THREE.Mesh(new THREE.PlaneGeometry(3.3,4.125),photoMat);card.add(photo);
@@ -708,15 +704,15 @@ const r2=ring(4.1,.018,TEAL,Math.PI*1.2,.85);const r2b=ring(4.1,.07,TEAL,Math.PI
 const g2=new THREE.Group();g2.add(r2,r2b);g2.rotation.set(-.35,.25,2.2);root.add(g2);
 const r3=ring(5.2,.01,LIME,Math.PI*2,.18);r3.rotation.x=1.35;root.add(r3);
 /* comet dot on ring */
-const comet=new THREE.Mesh(new THREE.SphereGeometry(.09,16,16),new THREE.MeshBasicMaterial({color:0xe8ffc2}));g1.add(comet);
+const comet=new THREE.Mesh(new THREE.SphereGeometry(.09,16,16),new THREE.MeshBasicMaterial({color:0xe6f2ff}));g1.add(comet);
 const cometGlow=new THREE.Sprite(new THREE.SpriteMaterial({map:glowTex,blending:THREE.AdditiveBlending,depthWrite:false,transparent:true}));cometGlow.scale.set(1.4,1.4,1);comet.add(cometGlow);
 
 /* shield (appears on scroll) */
 const shape=new THREE.Shape();shape.moveTo(0,1.25);shape.lineTo(1,.9);shape.lineTo(1,.1);shape.bezierCurveTo(1,-.65,.55,-1.05,0,-1.3);shape.bezierCurveTo(-.55,-1.05,-1,-.65,-1,.1);shape.lineTo(-1,.9);shape.closePath();
 const shGeo=new THREE.ExtrudeGeometry(shape,{depth:.35,bevelEnabled:true,bevelThickness:.12,bevelSize:.08,bevelSegments:6,curveSegments:32});shGeo.center();
-const shield=new THREE.Mesh(shGeo,new THREE.MeshStandardMaterial({color:0x8bcf2a,metalness:.35,roughness:.28,emissive:0x2c4a08,emissiveIntensity:.6}));
+const shield=new THREE.Mesh(shGeo,new THREE.MeshStandardMaterial({color:0x3d7bff,metalness:.45,roughness:.25,emissive:0x0b2a66,emissiveIntensity:.6}));
 const ck=new THREE.Shape();ck.moveTo(-.5,.02);ck.lineTo(-.18,-.3);ck.lineTo(.52,.42);ck.lineTo(.38,.55);ck.lineTo(-.18,-.02);ck.lineTo(-.36,.16);ck.closePath();
-const ckm=new THREE.Mesh(new THREE.ExtrudeGeometry(ck,{depth:.12,bevelEnabled:true,bevelThickness:.03,bevelSize:.02,bevelSegments:3}),new THREE.MeshStandardMaterial({color:0xf4ffe4,metalness:.1,roughness:.3,emissive:0x1d2a10,emissiveIntensity:.4}));
+const ckm=new THREE.Mesh(new THREE.ExtrudeGeometry(ck,{depth:.12,bevelEnabled:true,bevelThickness:.03,bevelSize:.02,bevelSegments:3}),new THREE.MeshStandardMaterial({color:0xf4ffe4,metalness:.1,roughness:.3,emissive:0x10203a,emissiveIntensity:.4}));
 ckm.position.set(0,-.05,.3);const ckb=ckm.clone();ckb.rotation.y=Math.PI;ckb.position.z=-.3;shield.add(ckb);shield.add(ckm);
 const shG=new THREE.Group();shG.add(shield);shG.scale.setScalar(.001);root.add(shG);
 
@@ -726,12 +722,6 @@ for(let i=0;i<PN;i++){pp[i*3]=(Math.random()-.5)*30;pp[i*3+1]=(Math.random()-.5)
 pg.setAttribute('position',new THREE.BufferAttribute(pp,3));pg.setAttribute('color',new THREE.BufferAttribute(pc,3));
 const dotTex=(()=>{const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d');const g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.35,'rgba(255,255,255,.5)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,64,64);return new THREE.CanvasTexture(c)})();
 const pts=new THREE.Points(pg,new THREE.PointsMaterial({size:.09,map:dotTex,vertexColors:true,transparent:true,opacity:.85,blending:THREE.AdditiveBlending,depthWrite:false}));scene.add(pts);
-
-/* bubbles */
-const bubTex=(()=>{const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');
-  const g=x.createRadialGradient(128,128,90,128,128,128);g.addColorStop(0,'rgba(166,233,74,0)');g.addColorStop(.85,'rgba(166,233,74,.18)');g.addColorStop(1,'rgba(201,245,122,.55)');x.fillStyle=g;x.beginPath();x.arc(128,128,127,0,7);x.fill();
-  const h=x.createRadialGradient(90,80,0,90,80,60);h.addColorStop(0,'rgba(255,255,255,.35)');h.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=h;x.beginPath();x.arc(128,128,127,0,7);x.fill();return new THREE.CanvasTexture(c)})();
-const bubbles=[];[[-6.5,2.6,-3,1.6],[-4.2,-1.8,-1,1],[5.6,3.2,-4,1.2],[6.2,-2.4,-2,.8],[-1.2,3.9,-6,.9]].forEach(([x,y,z,s],i)=>{const b=new THREE.Sprite(new THREE.SpriteMaterial({map:bubTex,transparent:true,depthWrite:false}));b.position.set(x,y,z);b.scale.set(s,s,1);b.userData={y,ph:i*1.3};scene.add(b);bubbles.push(b)});
 
 /* layout */
 function layout(){const w=cv.clientWidth,h=cv.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();
@@ -757,7 +747,6 @@ function frame(){requestAnimationFrame(frame);if(!vis)return;
   shG.rotation.y=t*.6*a+p*3;shG.position.y=-.2+Math.sin(t)*.08*a;shG.position.z=1.2-p*1.5;
   grid.position.z=(t*.6*a)%1;gridMat.opacity=.16+p*.06;
   pts.rotation.y=t*.02*a;pts.position.y=-p*2;
-  bubbles.forEach(b=>{b.position.y=b.userData.y+Math.sin(t*.7+b.userData.ph)*.25*a-p*2});
   renderer.render(scene,cam)}
 frame();
 </script>
