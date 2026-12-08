@@ -691,7 +691,7 @@ function onScroll(){
 /* signature draw */
 (()=>{const sv=document.querySelector('.sig');if(!sv)return;const ps=[...sv.querySelectorAll('path')];const ls=ps.map(p=>p.getTotalLength());const tot=ls.reduce((a,b)=>a+b,0);let t=.5;
   ps.forEach((p,i)=>{const d=Math.max(.08,ls[i]/tot*3.2);p.style.setProperty('--l',ls[i]+1);p.style.setProperty('--d',d+'s');p.style.setProperty('--dl',t+'s');t+=d*.92});
-  if(RM)ps.forEach(p=>p.style.strokeDashoffset=0);else requestAnimationFrame(()=>sv.classList.add('draw'))})();
+  if(RM)ps.forEach(p=>p.style.strokeDashoffset=0);else setTimeout(()=>sv.classList.add('draw'),40)})();
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
 
 let il='en';try{il=localStorage.getItem('lang')||((navigator.language||'').startsWith('fr')?'fr':'en')}catch(e){}
@@ -699,7 +699,7 @@ setL(il);
 tilt($('pcard'),6);
 $('y').textContent=new Date().getFullYear();
 document.querySelectorAll('.rv,.blurin,.stat').forEach(e=>io.observe(e));
-requestAnimationFrame(()=>{document.body.classList.add('ready');setTimeout(()=>$('h1').classList.add('go'),120)});
+setTimeout(()=>{document.body.classList.add('ready');setTimeout(()=>$('h1').classList.add('go'),120)},30);
 onScroll();
 </script>
 </body>
