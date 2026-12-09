@@ -712,7 +712,7 @@ function onScroll(){
 (()=>{const sv=document.querySelector('.sig');if(!sv)return;const p=sv.querySelector('path');p.style.setProperty('--l',Math.ceil(p.getTotalLength())+4);
   const hero=document.querySelector('.hero'),h1=$('h1');
   const sw=()=>{const hr=hero.getBoundingClientRect();if(hr.width>1020){const r=h1.getBoundingClientRect(),ro=document.querySelector('.hrole').getBoundingClientRect(),w=hr.width*.7,k=w/1190;
-      sv.style.width=w+'px';sv.style.left=(r.left-hr.left+hr.width*.11-190*k)+'px';sv.style.top=(ro.top-hr.top+ro.height/2-190*k)+'px'}else{sv.style.width=sv.style.left=sv.style.top=''}
+      sv.style.width=w+'px';sv.style.left=(r.left-hr.left+r.width*.62-190*k)+'px';sv.style.top=(r.top-hr.top+r.height*.5-185*k)+'px'}else{sv.style.width=sv.style.left=sv.style.top=''}
     const k=sv.getBoundingClientRect().width/1190||1;p.style.strokeWidth=Math.max(1.7,.9/k)};sw();addEventListener('resize',sw);document.fonts&&document.fonts.ready.then(sw);
   if(RM)p.style.strokeDashoffset=0;else setTimeout(()=>sv.classList.add('draw'),40)})();
 /* portrait: squares fly in and assemble, then the real photo fades in */
